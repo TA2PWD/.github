@@ -1,0 +1,9 @@
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="100%" alt="TA2PWD: small tools for the terminal, the desktop and the phone"></picture>
+
+I'm [Muhammed Emin](https://github.com/Muhammededgn), and this is where I keep the projects I make for my own use. TA2PWD is my amateur radio call sign.
+
+<a href="https://github.com/TA2PWD/ssh-control"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ssh-control-dark.svg"><img src="assets/ssh-control-light.svg" width="100%" alt="ssh-control: SSH connection manager with a terminal UI. Servers and credentials stay on your machine in one encrypted file. Written in Rust."></picture></a>
+
+<p><a href="https://github.com/TA2PWD/dinamic-island"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dinamic-island-dark.svg"><img src="assets/dinamic-island-light.svg" width="50%" alt="Dinamic Island: a bar at the top of Windows 11 that opens when you point at it. Rust and React."></picture></a><a href="https://github.com/TA2PWD/Second-Lock"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/second-lock-dark.svg"><img src="assets/second-lock-light.svg" width="50%" alt="Second Lock: a second lock screen page for Android that you design yourself. Kotlin."></picture></a></p>
+
+<p><a href="https://github.com/TA2PWD/NoiseApp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/noiseapp-dark.svg"><img src="assets/noiseapp-light.svg" width="50%" alt="NoiseApp: splits a song into vocals, drums, bass and other. Rust, early stage."></picture></a><a href="https://github.com/TA2PWD/GrandHaritage"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/grandharitage-dark.svg"><img src="assets/grandharitage-light.svg" width="50%" alt="GrandHaritage: 3D parkour game by a team of five, made for KBU GameJam'25. Unreal Engine."></picture></a></p>
